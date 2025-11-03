@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ارتباط با ما</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ffd1dc 0%, #ffffff 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.2);
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            border: 2px solid #ffb6c1;
+        }
+        
+        h1 {
+            color: #ff69b4;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+        
+        .buttons-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border: 2px solid transparent;
+        }
+        
+        .btn i {
+            margin-left: 10px;
+            font-size: 24px;
+        }
+        
+        .btn-ita {
+            background-color: #8a2be2;
+            color: white;
+        }
+        
+        .btn-ita:hover {
+            background-color: #7a1fd2;
+            transform: translateY(-3px);
+        }
+        
+        .btn-telegram {
+            background-color: #0088cc;
+            color: white;
+        }
+        
+        .btn-telegram:hover {
+            background-color: #0077bb;
+            transform: translateY(-3px);
+        }
+        
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            color: white;
+        }
+        
+        .btn-instagram:hover {
+            transform: translateY(-3px);
+            opacity: 0.9;
+        }
+        
+        .btn-phone {
+            background-color: #25d366;
+            color: white;
+        }
+        
+        .btn-phone:hover {
+            background-color: #20bd5c;
+            transform: translateY(-3px);
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .btn {
+                padding: 12px 20px;
+                font-size: 16px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>با ما در ارتباط باشید</h1>
+        <div class="buttons-container">
+            <a href="https://search.eitaa.com/?url=https://eitaa.com/taktab_vr" class="btn btn-ita">
+                <i class="fab fa-itunes"></i>
+                کانال ایتا
+            </a>
+            <a href="https://t.me/+pY_wCjQodY0yYTJh" class="btn btn-telegram">
+                <i class="fab fa-telegram"></i>
+                کانال تلگرام
+            </a>
+            <a href="taktab_vr" class="btn btn-instagram">
+                <i class="fab fa-instagram"></i>
+                پیج اینستاگرام
+            </a>
+            <a href="#" class="btn btn-phone">
+                <i class="fas fa-phone"></i>
+                شماره تماس: 09354149835
+            </a>
+        </div>
+    </div>
+</body>
+</html>
